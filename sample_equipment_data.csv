@@ -1,0 +1,4 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Pump A,Pump,20,5,120
+Valve B,Valve,15,3,80
+Reactor C,Reactor,50,10,300
